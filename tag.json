@@ -1,0 +1,32 @@
+{
+  "X_series": [
+    {"address": "X0", "Comment": "CONTROL_ON"},
+    {"address": "X7", "Comment": "Emergency"}
+  ],
+  "Y_series": [
+    {"address": "Y12", "Comment": "conveyor"}
+  ],
+  "M_series": [
+    {"address": "M10", "Comment": "Manual Mode"},
+    {"address": "M20", "Comment": "Auto Mode"},
+    {"address": "M25", "Comment": "Auto Running"},
+    {"address": "M1", "Comment": "All Door Open"},
+    {"address": "M2", "Comment": "All Door Close"},
+    {"address": "M50", "Comment": "Panel Emergency Pressed"},
+    {"address": "M6", "Comment": "All Conveyer Emergency"}
+  ],
+  "D_series": [
+    {"address": "D500", "Comment": "Zone 1 Set Temp"},
+    {"address": "D502", "Comment": "Zone 1 Act Temp"},
+    {"address": "D504", "Comment": "Zone 2 Set Temp"},
+    {"address": "D506", "Comment": "Zone 2 Act Temp"},
+    {"address": "D508", "Comment": "Zone 3 Set Temp"},
+    {"address": "D510", "Comment": "Zone 3 Act Temp"},
+    {"address": "D512", "Comment": "Zone 4 Set Temp"},
+    {"address": "D514", "Comment": "Zone 4 Act Temp"},
+    {"address": "D536", "Comment": "Zone 10 Set Temp"},
+    {"address": "D780", "Comment": "Plant Running Time Sec"},
+    {"address": "D782", "Comment": "Plant Running Time Min"},
+    {"address": "D784", "Comment": "Plant Running Time Hours"}
+  ]
+}
